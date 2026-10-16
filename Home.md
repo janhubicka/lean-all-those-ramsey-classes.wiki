@@ -23,6 +23,7 @@ pinned dependency.
 | [Using the library](Using-the-library) | Lake installation, imports, definitions and running examples |
 | [Published statements](Published-statements) | Exact 2019 theorem scopes, corrections, proofs and unverified claims |
 | [Proof architecture](Proof-architecture) | Generated closure profiles, strict-tree sparsening and fresh-tag pass |
+| [Section 3 lifts](Lift-homogenization) | Verified forbidden-piece geometry, conditional flips, and remaining injectivity gap |
 | [Applications](Applications) | Complete paper examples, auxiliary Steiner class, remaining metric/countable-unary tasks |
 | [Audit and validation](Audit-and-validation) | Theorem-level adversarial checks, source trust, unused-code criteria |
 | [Publishing](Publishing) | Source-controlled wiki and automatic GitHub synchronization |
